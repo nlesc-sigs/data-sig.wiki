@@ -1,7 +1,6 @@
 # Inventory of tools and data formats
 
-This is an overview of useful data-related software that were/are used in
-in the projects at the [Netherlands eScience Center](https://esciencecenter.nl).
+This is an overview of useful data-related software that were/are used in the projects at the [Netherlands eScience Center](https://esciencecenter.nl).
 
 | Software | I/O formats | API | Description | Projects | Engineers |
 |----------|-------------|-----|-------------|----------|-----------|
