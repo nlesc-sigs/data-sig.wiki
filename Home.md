@@ -12,5 +12,5 @@ Center](https://esciencecenter.nl).
 | [SQLite](https://sqlite.org/) | CSV, TSV, GFF | SQL | (embedded) Relational DB | candYgene | Arnold |
 | [Apache Solr](http://lucene.apache.org/solr/) | TXT, XML | [Solr client APIs](http://lucene.apache.org/solr/guide/7_7/client-api-lineup.html#client-api-lineup) (RESTful) | full-text search platform | candYgene | Arnold |
 | [SIGA.py](https://github.com/candYgene/siga) | GFF->SQLite DB->RDF | Python | Command-line tool to transform (semantify) genome annotations | ODEX4all, candYgene | Arnold |
-| SAMtools |SAM, BAM|||
+| SAMtools |BAM|||
 | VCF/BCFtools |VCF, BCF|||
