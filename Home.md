@@ -7,10 +7,11 @@ This is an overview of useful data-related software that were/are used in the pr
 | [OpenRefine](https://github.com/OpenRefine/OpenRefine) | CSV, TSV, RDF | [GREL](https://github.com/OpenRefine/OpenRefine/wiki/General-Refine-Expression-Language) | Data cleaning & munging | ODEX4all, candYgene | Arnold |
 | [Virtuoso Universal Server (OSE)](http://vos.openlinksw.com/owiki/wiki/VOS/) | CSV, TSV, XML, RDF, JSON | PL/SQL, SPARQL |Object-relational DB, RDF Quad Store | ODEX4all, candYgene, HADRIANVS, EOSCpilot LOFAR, GTCG | Arnold |
 | [Neo4j](https://neo4j.com/) | CSV, TSV | Cypher | Graph DB | GTCG | Arnold |
-| [SQLite](https://sqlite.org/) | CSV, TSV, [GFF](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) | SQL | (embedded) Relational DB | candYgene | Arnold |
+| [SQLite](https://sqlite.org/) | CSV, TSV, [GFF](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) | SQL | (embedded) Relational DB | candYgene, eMetabolomics, 3D-e-Chem | Arnold, Stefan |
 | [Apache Solr](http://lucene.apache.org/solr/) | TXT, XML | [Solr client APIs](http://lucene.apache.org/solr/guide/7_7/client-api-lineup.html#client-api-lineup) (RESTful) | full-text search platform | candYgene | Arnold |
 | [SIGA.py](https://github.com/candYgene/siga) | GFF->SQLite DB->RDF | Python | Command-line tool to transform (semantify) genome annotations | ODEX4all, candYgene | Arnold |
 | SAMtools |BAM|||
 | VCF/BCFtools |VCF, BCF|||
+|PostgreSQL + PostGIS	|CSV	|Postgresql API	|Relational database with geopspatial extension|	eEcology|Stefan|
 
 TODO
