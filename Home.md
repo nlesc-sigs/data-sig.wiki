@@ -10,8 +10,8 @@ This is an overview of useful data-related software that were/are used in the pr
 | [SQLite](https://sqlite.org/) | CSV, TSV, [GFF](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) | SQL | (embedded) Relational DB | candYgene, eMetabolomics, 3D-e-Chem | Arnold, Stefan |
 | [Apache Solr](http://lucene.apache.org/solr/) | TXT, XML | [Solr client APIs](http://lucene.apache.org/solr/guide/7_7/client-api-lineup.html#client-api-lineup) (RESTful) | full-text search platform | candYgene | Arnold |
 | [SIGA.py](https://github.com/candYgene/siga) | GFF->SQLite DB->RDF | Python | Command-line tool to transform (semantify) genome annotations | ODEX4all, candYgene | Arnold |
-| SAMtools |BAM|||
-| VCF/BCFtools |VCF, BCF|||
+| SAMtools |BAM|||GTCG|Arnold
+| VCF/BCFtools |VCF, BCF|||GTCG|Arnold
 | [PostgreSQL](https://www.postgresql.org/) + [PostGIS](https://postgis.net/) | CSV | Postgresql API | Relational database with geopspatial extension | eEcology | Stefan | 
 | [THREDDS data server](https://www.unidata.ucar.edu/software/thredds/current/tds/) | NetCDF | OpenDAP, WMS, HTTP | Remote access for NetCDF files | eWatercycle II | Stefan
 
